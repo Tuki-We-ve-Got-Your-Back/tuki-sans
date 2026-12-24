@@ -2,6 +2,8 @@
 
 A free font built to make reading easier for dyslexic readers.
 
+Made by Tuki: [tuki.support](https://tuki.support)
+
 **Get it:** open the [`fonts/ttf`](fonts/ttf) folder, download the files and double-click each one to install. Free to use. Free to change.
 
 ![Tuki Sans. I, l and 1 look different. Double letters get a small dot. Vowels stand out. Zero never looks like O.](documentation/tuki-sans.png)
@@ -30,5 +32,7 @@ Tuki Sans is open source, under the SIL Open Font License 1.1. The full text is 
 ## Thanks
 
 Tuki Sans is built on two open fonts: [DM Sans](https://github.com/googlefonts/dm-fonts) and [Poppins](https://github.com/itfoundry/Poppins). Thank you to the people who made them.
+
+Made by Tuki: [tuki.support](https://tuki.support)
 
 You've Got This and We've Got Your Back! 💪
