@@ -1,0 +1,43 @@
+FONTLOG for Tuki Sans
+---------------------
+
+This file records what Tuki Sans is and how it has changed.
+Tuki Sans is released under the SIL Open Font License 1.1 (see OFL.txt).
+
+What it is
+----------
+Tuki Sans is a font family built to make reading easier for dyslexic readers.
+- Tuki Sans Text (10 fonts) is based on DM Sans, 14pt optical size.
+- Tuki Sans Display (14 fonts) is based on Poppins.
+
+What we changed from DM Sans and Poppins
+----------------------------------------
+- Capital I has bars at top and bottom, so I, l and 1 look different.
+- Small l has a small foot.
+- A small dot sits under the second letter of a double letter (summer, coffee).
+  It is an OpenType contextual alternate (calt), so it shows by itself.
+- In Text, small consonants are drawn lighter than the vowels:
+  the consonant stroke is 81% of the vowel stroke.
+- Text has a dotted zero. Display has a zero with a line through it.
+  In Text, the "zero" feature gives the lined zero.
+- Display gained the Dutch IJ and ij letters.
+
+Known limits in 0.9
+-------------------
+- Not yet tested with a group of dyslexic readers.
+- Letter spacing (kerning) was not re-tuned after the consonants became lighter.
+- In Display, the capital I with ogonek has no bars.
+- The dot under double letters is not switched off for languages that
+  already put marks under letters, such as Vietnamese and Yoruba.
+- The new shapes were drawn by script, not by hand.
+- No variable font.
+
+Changes
+-------
+24 December 2026, version 0.9
+- First public version.
+
+Thanks
+------
+DM Sans: Colophon Foundry, Jonny Pinhorn and the DM Sans Project Authors.
+Poppins: Indian Type Foundry, Ninad Kale, Jonny Pinhorn and the Poppins Project Authors.
